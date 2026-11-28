@@ -111,6 +111,82 @@ python3 winteam_agent.py tools     # list Cotlet.dev tools
 python3 winteam_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in WinTeam
+
+These are real jobs WinTeam users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in WinTeam account.
+
+### Overtime and punches
+
+#### Can ChatGPT or Claude warn me about overtime in WinTeam before the week closes?
+
+Yes. WinTeam has an Overtime Warning Report under Reports. With Cotlet, ChatGPT or Claude runs it in your signed-in WinTeam login and lists jobs and employees with overtime scheduled or worked, with the extra cost. WinTeam runs in a remote desktop, so this goes by screen and position and is slower than a normal web page.
+
+Ask your agent: "Run the Overtime Warning Report for this week and list jobs and employees with overtime scheduled or worked, with the extra cost. Change nothing."
+
+As an API endpoint: Yes. Do the report once with your agent in Cotlet and save it as an endpoint, then call it every morning from n8n, Make or Zapier to get overtime risk in Slack or your inbox.
+
+#### Can ChatGPT or Claude find wrong punches in WinTeam and fix them before they hit payroll?
+
+Yes. With Cotlet, your agent reads the TeamTime punches for the pay period in your signed-in WinTeam login, lists each clock in or out outside the norm and proposes the correction for each employee. Nothing changes until you say yes.
+
+Ask your agent: "List employees whose clock in or out is outside the norm this pay period and what each one needs corrected. Wait for my OK before any change."
+
+As an API endpoint: Yes. Save the punch check as an endpoint in Cotlet and call it every day from n8n, Make or Zapier to get the exceptions before payroll week.
+
+### Schedule and crew
+
+#### Can ChatGPT or Claude cover open shifts on a job in WinTeam and suggest who is free and trained?
+
+Yes. WinTeam lets you schedule an employee into an open shift in Personnel Scheduling. With Cotlet, your agent lists the open shifts on your jobs this week and suggests free, trained employees for each. Nobody is scheduled until you say yes.
+
+Ask your agent: "Show me the open shifts on my jobs this week and which employees are free and trained for each. Schedule nobody until I approve."
+
+As an API endpoint: Yes. Save the open-shift list as an endpoint in Cotlet and call it every evening from n8n, Make or Zapier.
+
+#### Can ChatGPT or Claude publish the schedule in WinTeam and tell the crew about changed shifts?
+
+Yes. WinTeam has Publish/Notify in Personnel Scheduling. With Cotlet, your agent lists the shifts that changed and who would be told, then publishes and notifies in your signed-in login. Nothing is sent until you say yes.
+
+Ask your agent: "Publish next week's schedule for the Dallas branch and send the notification to the people whose shifts changed, after I read the list."
+
+As an API endpoint: Yes. Save the publish step as an endpoint in Cotlet and call it from n8n, Make or Zapier on a set day, with your OK before it runs.
+
+### Payroll prep
+
+#### Can ChatGPT or Claude walk me through a payroll run checklist in WinTeam?
+
+Partly. With Cotlet, your agent reads Payroll and TeamTime in your signed-in WinTeam login and lists unapproved hours, missing punches and employees with no pay rate. Processing payroll stays with you, and Cotlet does not pay anyone.
+
+Ask your agent: "Walk me through where this pay period stands: unapproved hours, missing punches, employees with no pay rate. Do not process payroll."
+
+As an API endpoint: Yes. Save the checklist as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to get open items by email.
+
+### Invoices and aging
+
+#### Can ChatGPT or Claude check which WinTeam invoices are unsent or over 30 days and draft reminders?
+
+Yes. WinTeam's Accounts Receivable has Invoice Processing and an Invoice Aging report. With Cotlet, your agent lists the invoices still unsent this month and those over 30 days, and drafts a reminder for each late one. Nothing is sent until you say yes.
+
+Ask your agent: "Which client invoices are still unsent this month, and which are over 30 days? Draft a reminder for each late one. Send nothing."
+
+As an API endpoint: Yes. Save the aging list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+### Job costs and bids
+
+#### Can ChatGPT or Claude show which contracts make money in WinTeam by comparing job cost with budget?
+
+Yes. WinTeam's Job Costing has an On Screen Job Cost Analysis. With Cotlet, your agent reads actual against budget labor and cost for each job this quarter and flags the jobs losing money.
+
+Ask your agent: "For each job, show actual against budget labor and cost this quarter and flag the ones losing money."
+
+As an API endpoint: Yes. Save the job cost check as an endpoint in Cotlet and call it on the first of each month from n8n, Make or a script.
+
+#### Can ChatGPT or Claude turn a won TeamBid bid into a job in WinTeam?
+
+Partly. TeamBid has its own integration with WinTeam. With Cotlet, your agent reads the won prospect and lists what is missing to create its job, positions and tasks in WinTeam. Nothing is created until you say yes.
+
+Ask your agent: "Take the won prospect Riverside Medical from TeamBid and list what is missing to create its job, positions and tasks in WinTeam."
+
 ## Questions from WinTeam users
 
 **Does WinTeam have an API?**
